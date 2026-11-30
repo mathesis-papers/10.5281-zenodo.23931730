@@ -43,6 +43,8 @@ Original authors are listed above. Formalization contributors and attribution ar
 
 [中文阅读](https://papers.trureturing.org/10.5281-zenodo.23931730/bajnok-beatty-original-conjecture-4-1/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23931730/bajnok-beatty-original-conjecture-4-1/en/)
 
+[Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
+
 [Slides](https://papers.trureturing.org/10.5281-zenodo.23931730/bajnok-beatty-original-conjecture-4-1/slides/) ([sources](books/bajnok-beatty-original-conjecture-4-1/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23931730/bajnok-beatty-original-conjecture-4-1/films/) ([sources](books/bajnok-beatty-original-conjecture-4-1/films/))
 
 These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23931730/mathesis-materials.json).

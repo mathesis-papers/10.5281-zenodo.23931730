@@ -20,9 +20,9 @@
   "sha256": {
     "CHANGELOG.md": "a24c33be5c0b6029489a2c8419bb55d317fd1d1c0fb6165e206910b266ee18ee",
     "CITATION.cff": "a0e10d98866a8c02cef7ed9f601a56915c9af0849d100778e2d81eacef6dcd77",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "5338e32a35e54dc8a044aa5630cf518018b1a8d879fcaec0df820df0d61cb426",
+    "README.md": "edd2f9d12133fd719adfffb6f1d09a27256844ff85345de74e1d0b2513f979f1",
     "formalization/nodes.json": "217e1e67d7c683ab59b0bd3fa12f46f0c26676efe1c804e25c598272627824ed",
     "manuscript/bajnok-beatty-conjectures/README.md": "09eb0f86499ff10d10b0dc8aef40ad5f5fdcbe59e6c57412f347b6c1340d7cf2",
     "manuscript/bajnok-beatty-conjectures/SHA256SUMS": "2b8e0710a694fbe6fa62967d04300b1e16ce8fd016ea09216111dab98abe755c",
@@ -34,5 +34,5 @@
     "paper.json": "7120f0f35e840ce990c9fbbec38bfcd6ccc50ae313833dc815fc53e8ca51c792",
     "paper.pdf": "a0fbaedc2c607e5862f3580fac346a6e5f16e7474e92a1cfe1d19225d09cefc8"
   },
-  "snapshot_identity": "71234d4eca67669e4436145b7670629a3c0c116e9caf8da27f011bfede197880"
+  "snapshot_identity": "18aad3dcf2e405d8c37bc18f5ba9b19fb8adab08088a2e59a0b9b1f21e208869"
 }

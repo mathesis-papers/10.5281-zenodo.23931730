@@ -41,15 +41,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/10.5281-zenodo.23931730/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.23931730-bajnok-beatty-conjectures-4-1-and-1-6-arxiv-2406-04045v1-section-4-p-10/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23931730/bajnok-beatty-original-conjecture-4-1/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23931730/bajnok-beatty-original-conjecture-4-1/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23931730-bajnok-beatty-conjectures-4-1-and-1-6-arxiv-2406-04045v1-section-4-p-10/bajnok-beatty-original-conjecture-4-1/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23931730-bajnok-beatty-conjectures-4-1-and-1-6-arxiv-2406-04045v1-section-4-p-10/bajnok-beatty-original-conjecture-4-1/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/10.5281-zenodo.23931730/bajnok-beatty-original-conjecture-4-1/slides/) ([sources](books/bajnok-beatty-original-conjecture-4-1/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23931730/bajnok-beatty-original-conjecture-4-1/films/) ([sources](books/bajnok-beatty-original-conjecture-4-1/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.23931730-bajnok-beatty-conjectures-4-1-and-1-6-arxiv-2406-04045v1-section-4-p-10/bajnok-beatty-original-conjecture-4-1/slides/) ([sources](books/bajnok-beatty-original-conjecture-4-1/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23931730-bajnok-beatty-conjectures-4-1-and-1-6-arxiv-2406-04045v1-section-4-p-10/bajnok-beatty-original-conjecture-4-1/films/) ([sources](books/bajnok-beatty-original-conjecture-4-1/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23931730/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23931730-bajnok-beatty-conjectures-4-1-and-1-6-arxiv-2406-04045v1-section-4-p-10/mathesis-materials.json).
 
 ## Book and formalization
 
